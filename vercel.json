@@ -1,0 +1,27 @@
+{
+  "version": 2,
+  "builds": [
+    {
+      "src": "api/*.py",
+      "use": "@vercel/python"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/api/list",
+      "dest": "api/list.py"
+    },
+    {
+      "src": "/api/add",
+      "dest": "api/add.py"
+    },
+    {
+      "src": "/api/update",
+      "dest": "api/update.py"
+    },
+    {
+      "src": "/api/delete",
+      "dest": "api/delete.py"
+    }
+  ]
+}
